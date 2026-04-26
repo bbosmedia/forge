@@ -1,0 +1,55 @@
+@import url("https://rsms.me/inter/inter.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	* {
+		@apply border-border-subtle;
+	}
+
+	html {
+		font-family: "Inter", system-ui, sans-serif;
+		font-feature-settings: "cv01", "ss03";
+	}
+
+	body {
+		@apply bg-background-marketing text-text-primary;
+		@apply font-sans text-body;
+		font-weight: 400;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	button,
+	input,
+	textarea,
+	select {
+		font-feature-settings: "cv01", "ss03";
+	}
+}
+
+@layer utilities {
+	.scrollbar-thin::-webkit-scrollbar {
+		width: 8px;
+		height: 8px;
+	}
+
+	.scrollbar-thin::-webkit-scrollbar-track {
+		background: transparent;
+	}
+
+	.scrollbar-thin::-webkit-scrollbar-thumb {
+		background: rgba(255, 255, 255, 0.1);
+		border-radius: 4px;
+	}
+
+	.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+		background: rgba(255, 255, 255, 0.15);
+	}
+
+	.scrollbar-track-transparent::-webkit-scrollbar-track {
+		background: transparent;
+	}
+}

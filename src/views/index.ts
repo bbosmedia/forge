@@ -1,0 +1,9 @@
+export { DashboardView } from "./DashboardView";
+export { IssuesView } from "./IssuesView";
+export { PomodoroView } from "./PomodoroView";
+export { NotesView } from "./NotesView";
+export { CalendarView } from "./CalendarView";
+export { HabitsView } from "./HabitsView";
+export { GoalsView } from "./GoalsView";
+export { AnalyticsView } from "./AnalyticsView";
+export { BookmarksView } from "./BookmarksView";
